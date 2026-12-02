@@ -151,3 +151,8 @@ The `--diameter`, `--rho` and `--wind-speed` options enable the C<sub>p</sub> an
 
 **Kaleb Kassa Lafebo**, M.Sc. Energy Engineering, University of Padova.
 [LinkedIn](https://www.linkedin.com/in/kaleb-kassa) · [GitHub](https://github.com/Kaleb-kass)
+
+
+## Licence
+
+Code and text: MIT (see `LICENSE`). Logos and other third-party material remain the property of their owners.
